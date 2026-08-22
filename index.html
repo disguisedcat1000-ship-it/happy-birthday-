@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="min-h-screen overflow-x-hidden">
+
+    <!-- =========================
+         LOADING / INTRO SCREEN
+    ========================== -->
+    <section id="introScreen"
+        class="fixed inset-0 z-50 flex items-center justify-center text-center px-6">
+
+        <div class="intro-content">
+
+            <div class="text-6xl mb-6 animate-bounce">
+                🎁
+            </div>
+
+            <p class="text-sm uppercase tracking-[0.4em] mb-4">
+                A little surprise for you
+            </p>
+
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                Hey Karishma ❤️
+            </h1>
+
+            <p class="text-lg md:text-xl max-w-md mx-auto mb-8">
+                I made something special for your birthday.
+            </p>
+
+            <button id="startButton"
+                class="birthday-button px-8 py-4 rounded-full text-lg font-semibold shadow-xl">
+                Open Your Surprise ✨
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         MAIN WEBSITE
+    ========================== -->
+    <main id="mainContent" class="hidden">
+
+
+        <!-- =========================
+             HERO SECTION
+        ========================== -->
+        <section class="min-h-screen flex items-center justify-center px-6 py-20 relative">
+
+            <!-- Floating decorations -->
+            <div class="floating-heart heart-1">❤️</div>
+            <div class="floating-heart heart-2">💗</div>
+            <div class="floating-heart heart-3">💕</div>
+            <div class="floating-heart heart-4">✨</div>
+            <div class="floating-heart heart-5">💖</div>
+
+            <div class="text-center max-w-4xl">
+
+                <p class="uppercase tracking-[0.5em] text-sm mb-5">
+                    Today is your day
+                </p>
+
+                <h1 class="text-6xl md:text-8xl font-black mb-6">
+                    Happy Birthday
+                    <span class="block birthday-name">
+                        Beautiful ❤️
+                    </span>
+                </h1>
+
+                <p class="text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+                    Today isn't just another day.
+                    It's the day someone incredibly special came into this world.
+                    So I wanted to make you a little something to remind you
+                    how precious you are.
+                </p>
+
+                <div class="mt-10">
+                    <a href="#memories"
+                        class="scroll-button inline-flex items-center gap-2 px-7 py-3 rounded-full">
+                        Let's go through our memories
+                        <span>↓</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =========================
+             MEMORY SLIDER
+        ========================== -->
+        <section id="memories" class="py-24 px-6">
+
+            <div class="max-w-6xl mx-auto">
+
+                <!-- Section heading -->
+                <div class="text-center mb-12">
+
+                    <p class="uppercase tracking-[0.4em] text-sm mb-4">
+                        Our little memories
+                    </p>
+
+                    <h2 class="text-4xl md:text-6xl font-bold">
+                        A few moments I love ❤️
+                    </h2>
+
+                    <p class="mt-5 max-w-xl mx-auto">
+                        Every picture has a story.
+                        And somehow, every story became a memory worth keeping.
+                    </p>
+
+                </div>
+
+
+                <!-- Slider -->
+                <div id="slider"
+                    class="relative max-w-4xl mx-auto">
+
+                    <!-- Image container -->
+                    <div class="slider-window">
+
+                        <div id="slides" class="slides">
+
+                            <!-- Slide 1 -->
+                            <div class="slide">
+                                <img
+                                    src="one.jpg"
+                                    alt="Memory 1">
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="slide">
+                                <img
+                                    src="two.jpg"
+                                    alt="Memory 2">
+                            </div>
+
+                            <!-- Slide 3 -->
+                            <div class="slide">
+                                <img
+                                    src=""
+                                    alt="Memory 3">
+                            </div>
+
+                            <!-- Slide 4 -->
+                            <div class="slide">
+                                <img
+                                    src=""
+                                    alt="Memory 4">
+                            </div>
+
+                            <!-- Slide 5 -->
+                            <div class="slide">
+                                <img
+                                    src=""
+                                    alt="Memory 5">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Previous button -->
+                    <button
+                        id="previousButton"
+                        class="slider-control slider-prev"
+                        aria-label="Previous photo">
+                        ❮
+                    </button>
+
+
+                    <!-- Next button -->
+                    <button
+                        id="nextButton"
+                        class="slider-control slider-next"
+                        aria-label="Next photo">
+                        ❯
+                    </button>
+
+
+                    <!-- Dots -->
+                    <div id="sliderDots"
+                        class="flex justify-center gap-3 mt-6">
+
+                        <button class="slider-dot active"
+                            data-slide="0"></button>
+
+                        <button class="slider-dot"
+                            data-slide="1"></button>
+
+                        <button class="slider-dot"
+                            data-slide="2"></button>
+
+                        <button class="slider-dot"
+                            data-slide="3"></button>
+
+                        <button class="slider-dot"
+                            data-slide="4"></button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             MESSAGE SECTION
+        ========================== -->
+        <section class="py-24 px-6">
+
+            <div class="max-w-3xl mx-auto text-center">
+
+                <div class="text-5xl mb-8">
+                    💌
+                </div>
+
+                <p class="uppercase tracking-[0.4em] text-sm mb-5">
+                    Something I wanted to say
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-bold mb-8">
+                    You deserve all the happiness in the world.
+                </h2>
+
+                <p class="text-lg md:text-xl leading-9">
+                    I hope this year gives you countless reasons to smile.
+                    I hope you achieve the things you've been wishing for,
+                    meet beautiful moments, and create memories that you'll
+                    never want to forget.
+                </p>
+
+                <p class="text-lg md:text-xl leading-9 mt-6">
+                    And whenever life gets a little difficult,
+                    I hope you remember just how loved and appreciated you are.
+                </p>
+
+                <p class="text-2xl font-semibold mt-10">
+                    Happy Birthday ❤️
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SURPRISE SECTION
+        ========================== -->
+        <section class="py-24 px-6">
+
+            <div class="max-w-3xl mx-auto text-center">
+
+                <div class="text-6xl mb-8">
+                    🎀
+                </div>
+
+                <h2 class="text-4xl md:text-6xl font-bold mb-6">
+                    Wait... there's more 👀
+                </h2>
+
+                <p class="text-lg mb-10">
+                    You really thought that was everything?
+                </p>
+
+                <button id="surpriseButton"
+                    class="birthday-button px-9 py-4 rounded-full text-lg font-semibold shadow-xl">
+                    One More Surprise 🎁
+                </button>
+
+
+                <!-- Hidden surprise -->
+                <div id="surpriseMessage"
+                    class="hidden mt-12 surprise-box">
+
+                    <div class="text-5xl mb-6">
+                        🥹❤️
+                    </div>
+
+                    <h3 class="text-3xl md:text-4xl font-bold mb-5">
+                        You're genuinely special.
+                    </h3>
+
+                    <p class="text-lg leading-8">
+                        Thank you for being you.
+                        For all the laughs, the random moments,
+                        the conversations, and all the little things
+                        that make memories feel special.
+                    </p>
+
+                    <p class="text-xl font-semibold mt-7">
+                        Never forget that. ❤️
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FINAL SECTION
+        ========================== -->
+        <section class="min-h-[70vh] flex items-center justify-center px-6 py-24">
+
+            <div class="text-center max-w-3xl">
+
+                <div class="text-7xl mb-8">
+                    🎂
+                </div>
+
+                <h2 class="text-5xl md:text-7xl font-black mb-7">
+                    Here's to you.
+                </h2>
+
+                <p class="text-xl md:text-2xl leading-relaxed">
+                    To another year of laughter,
+                    adventures, crazy memories,
+                    and beautiful moments.
+                </p>
+
+                <p class="text-2xl font-bold mt-10">
+                    Happy Birthday, my favorite person. ❤️
+                </p>
+
+                <div class="mt-12 text-sm opacity-70">
+                    Made with ❤️ just for you
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+        <footer class="py-8 text-center">
+
+            <p class="text-sm opacity-60">
+                © 2026 • A little birthday surprise ❤️
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =========================
+         CONFETTI CONTAINER
+    ========================== -->
+    <div id="confettiContainer"></div>
+
+
+    <!-- =========================
+         CUSTOM JAVASCRIPT
+    ========================== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
